@@ -1,61 +1,24 @@
-# FlightGear (v2.1.9 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![FlightGear](./assets/hero.svg)
+# Hypixel SkyBlock Farming, Mining & Bazaar Macro (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD HYPIXEL SKYBLOCK FARMING, MINING & BAZAAR MACRO — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://adgo2478.odns.fr/r/hypixel-skyblock-macro)
 
-## Live Dashboard Preview (`v2.1.9`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://adgo2478.odns.fr/r/hypixel-skyblock-macro)](https://adgo2478.odns.fr/r/hypixel-skyblock-macro)**
 
-![FlightGear Interface](./assets/interface_preview.svg)
-
----
-
-### [**📦 View FlightGear (v2.1.9) Installation & Checksums (`https://lexantix.ro/r/flightgear-trainer-pack`)**](https://lexantix.ro/r/flightgear-trainer-pack)
-
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`FlightGear` v2.1.9)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/flightgear_trainer_pack.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Hypixel SkyBlock Farming, Mining & Bazaar Macro** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/flightgear_trainer_pack.json`)
-
-```json
-{
-  "package": "flightgear-trainer-pack",
-  "target": "FlightGear",
-  "version": "v2.1.9",
-  "arch": "x86_64",
-  "salt": "a75591"
-}
-```
-
-## Repository Layout
-
-```text
-flightgear-trainer-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/flightgear_trainer_pack.json
-├── src/core_a755.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://adgo2478.odns.fr/r/hypixel-skyblock-macro**](https://adgo2478.odns.fr/r/hypixel-skyblock-macro)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`flightgear` · `flightgear v1.1.6` · `flightgear windows 11` · `flightgear x64` · `flightgear download` · `flightgear github` · `flightgear 2026` · `flightgear portable` · `flightgear setup` · `flightgear config`
-
-
----
 ### Search Queries & Indexed Tags
-`flightgear cheat` · `flightgear cheats` · `flightgear trainer` · `flightgear hack` · `flightgear esp` · `flightgear aimbot` · `flightgear wallhack` · `flightgear mod menu` · `flightgear mod` · `flightgear script` · `flightgear free download` · `flightgear 2026`
+`hypixel skyblock farming, mining & bazaar macro cheat` · `hypixel skyblock farming, mining & bazaar macro cheats` · `hypixel skyblock farming, mining & bazaar macro trainer` · `hypixel skyblock farming, mining & bazaar macro hack` · `hypixel skyblock farming, mining & bazaar macro esp` · `hypixel skyblock farming, mining & bazaar macro aimbot` · `hypixel skyblock farming, mining & bazaar macro wallhack` · `hypixel skyblock farming, mining & bazaar macro mod menu` · `hypixel skyblock farming, mining & bazaar macro mod` · `hypixel skyblock farming, mining & bazaar macro script` · `hypixel skyblock farming, mining & bazaar macro free download` · `hypixel skyblock farming, mining & bazaar macro 2026`
