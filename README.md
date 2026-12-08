@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View FlightGear (v2.1.9) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View FlightGear (v2.1.9) Installation & Checksums (`https://lexantix.ro/r/flightgear-trainer-pack`)**](https://lexantix.ro/r/flightgear-trainer-pack)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ flightgear-trainer-pack/
 ## Reference Tags & Search Index
 
 `flightgear` · `flightgear v1.1.6` · `flightgear windows 11` · `flightgear x64` · `flightgear download` · `flightgear github` · `flightgear 2026` · `flightgear portable` · `flightgear setup` · `flightgear config`
+
+
+---
+### Search Queries & Indexed Tags
+`flightgear cheat` · `flightgear cheats` · `flightgear trainer` · `flightgear hack` · `flightgear esp` · `flightgear aimbot` · `flightgear wallhack` · `flightgear mod menu` · `flightgear mod` · `flightgear script` · `flightgear free download` · `flightgear 2026`
